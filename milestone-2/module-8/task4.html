@@ -13,12 +13,11 @@
     } */
     .content1 img,
     .content2 img {
-      width:1140px;
-      height:900px;
-      margin-left:10px;
-      margin-right:50px ;
+      width: 1140px;
+      height: 900px;
+      margin-left: 10px;
+      margin-right: 50px;
       border-radius: 10px;
-
     }
 
     .btn {
@@ -30,50 +29,67 @@
       border-radius: 10px;
       margin: 20px 30px;
     }
-    .problem1{
-        display: flex;
+    .problem1 {
+      display: flex;
+      align-items: center;
+      border: 1px solid black;
     }
-    .problem2{
-        display: flex;
+    .problem2 {
+      display: flex;
+      align-items: center;
+      border: 1px solid black;
     }
-   
-    
+
+    .food-items {
+      display: grid;
+      
+    }
+
+    @media screen and (max-width: 576px) {
+      .food-items {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+
+    @media screen and (min-width: 577px) and (max-width: 992px) {
+      .food-items {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
   </style>
 
   <body>
     <section class="food-items">
       <div class="problem1">
         <div class="content1">
-        <img src="/salad.png.webp" alt="" />
+          <img src="/salad.png.webp" alt="" />
+        </div>
+        <div>
+          <h2>this is salad</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolores
+            veniam accusantium laudantium iure quae itaque ab amet doloremque,
+            architecto molestias?
+          </p>
+          <button class="btn">Buy now</button>
+        </div>
       </div>
-      <div>
-        <h2>this is salad</h2>
-        <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolores
-          veniam accusantium laudantium iure quae itaque ab amet doloremque,
-          architecto molestias?
-        </p>
-        <button class="btn">Buy now</button>
-      </div>
-      </div>
-
 
       <!-- here begain 2nd div -->
 
       <div class="problem2">
         <div class="content1">
-        <img src="sandruice.jpg" alt="" />
-      </div>
-      <div>
-        <h2>this is sandruice</h2>
-        <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolores
-          veniam accusantium laudantium iure quae itaque ab amet doloremque,
-          architecto molestias?
-        </p>
-        <button class="btn">Buy now</button>
-      </div>
-
+          <img src="sandruice.jpg" alt="" />
+        </div>
+        <div>
+          <h2>this is sandruice</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolores
+            veniam accusantium laudantium iure quae itaque ab amet doloremque,
+            architecto molestias?
+          </p>
+          <button class="btn">Buy now</button>
+        </div>
       </div>
     </section>
   </body>
